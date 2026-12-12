@@ -48,7 +48,13 @@ Selected Publications
 * Y. Song, Y. Fang, R. Wang, **H. Zhou**, et al., "A digital molecular microscope reveals dynamic secretion circuits of CAR-T serial killing," under review.
 * Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *arXiv preprint*, 2026. [[arXiv]](https://arxiv.org/abs/2611.04083)
 
-Teaching & Mentoring
+Teaching
 ======
-* ME-UY 4112 Mechanical Engineering Senior Design, Senior Design Mentor, NYU, Fall 2026: *Intelligent Companion Robot for ADRD Care* and *Low-Cost Precision Setup Joint for the dVRK*
+* ME-UY 4112 Mechanical Engineering Senior Design, NYU, Fall 2026
+  * Mentor: *Intelligent Companion Robot for ADRD Care*
+  * Mentor: *Low-Cost Precision Setup Joint for the dVRK*
 * ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, Teaching Assistant, NYU, Fall 2024
+
+Professional Service
+======
+* Reviewer: *ACM Transactions on Human-Robot Interaction (THRI)*; *IEEE Transactions on Medical Robotics and Bionics (T-MRB)*
