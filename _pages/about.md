@@ -53,7 +53,8 @@ Teaching
 * ME-UY 4112 Mechanical Engineering Senior Design, NYU, Fall 2026
   * Mentor: *Intelligent Companion Robot for ADRD Care*
   * Mentor: *Low-Cost Precision Setup Joint for the dVRK*
-* ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, Teaching Assistant, NYU, Fall 2024
+* ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, NYU, Fall 2024
+  * Teaching Assistant
 
 Professional Service
 ======
