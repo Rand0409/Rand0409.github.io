@@ -9,7 +9,7 @@ redirect_from:
 ---
 I am Haoran Zhou (周浩然), a Ph.D. candidate in Mechanical Engineering at the NYU Tandon School of Engineering, advised by Prof. Katsuo Kurabayashi and Prof. Chris Clark.
 
-My research focuses on robot learning and on learning from human signals. I work on world models, deep reinforcement learning, real2sim/sim2real transfer, and deformable-object manipulation, mostly on the da Vinci Research Kit (dVRK) and a Franka arm. I have also built wearable systems that learn from human physiological and neuromuscular signals, including a closed-loop system for dementia care deployed in a nursing home. I am especially interested in affective human–robot interaction and in robots that handle deformable objects.
+My research focuses on robot learning and learning from human signals, including world models, reinforcement learning, sim2real transfer, and wearable sensing. I am especially interested in deformable-object manipulation and affective human–robot interaction.
 
 Before my Ph.D., I spent two years as an embedded systems engineer at Easy Aerial Inc. in the Brooklyn Navy Yard, working on autonomous drone hardware and software.
 
@@ -19,7 +19,7 @@ Research Projects
 ======
 
 **World Models for Robot Manipulation**  
-Learning world models and robot policies in simulation, evaluated on real robots.
+Learning world models and robot policies in simulation, evaluated on the dVRK and a Franka arm.
 
 **Wearable Sensing for Surgical Teleoperation**  
 Decoding surgeons' arm and hand motion from wearable muscle and motion sensors to control a surgical robot.
