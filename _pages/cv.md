@@ -59,7 +59,7 @@ Publications
 
 Patents
 ======
-* Y. Song, K. Kurabayashi, and **H. Zhou**, "dFAST: A digital molecular microscope reveals dynamic secretion circuits of CAR-T serial killing," patent application under review.
+* Y. Song, K. Kurabayashi, and **H. Zhou**, "Systems and Methods for Spatiotemporal Molecular Imaging and Functional Profiling of Individual Cells," U.S. Provisional Patent Application No. 64/120,757, filed July 28, 2026.
 
 Skills
 ======
