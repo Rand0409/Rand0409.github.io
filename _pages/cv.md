@@ -51,6 +51,7 @@ Publications
 * Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *arXiv preprint* arXiv:2611.04083, 2026. [arXiv](https://arxiv.org/abs/2611.04083)
 
 **Conference**
+* K. Ray, **H. Zhou**, K. Kurabayashi, N. Jiang, and Q. Zhou, "Quantifying Autonomic Responses to Music Intervention in Dementia," *Alzheimer's & Dementia*, vol. 22, no. S4, Art. no. e006687, Dec. 2026.
 * P. Paik, X. Zhou, and **H. Zhou**, "Passive and Safety-Critical Haptics-Enabled Framework for Time-Delayed Robot Teleoperation," *2026 IEEE Haptics Symposium (HAPTICS)*, pp. 1–7, 2026.
 
 **Journal**

@@ -40,6 +40,7 @@ Selected Publications
 * A. Altebani, **H. Zhou**, S. Mehrdad, F. Alambeigi, and S. F. Atashzar, "Design, Fabrication, and Validation of a New Family of 3D-Printable Structurally-Programmable Actuators for Soft Robotics," *IEEE Robotics and Automation Letters*, 2021. [[DOI]](https://doi.org/10.1109/LRA.2021.3101860)
 
 **Conference**
+* K. Ray, **H. Zhou**, K. Kurabayashi, N. Jiang, and Q. Zhou, "Quantifying Autonomic Responses to Music Intervention in Dementia," *Alzheimer's & Dementia*, vol. 22, no. S4, 2026.
 * P. Paik, X. Zhou, and **H. Zhou**, "Passive and Safety-Critical Haptics-Enabled Framework for Time-Delayed Robot Teleoperation," *IEEE Haptics Symposium (HAPTICS)*, 2026.
 
 **Under Review**
