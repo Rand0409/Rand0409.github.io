@@ -45,10 +45,10 @@ Publications
 ======
 
 **Under Review**
-* **H. Zhou**, et al., "A Closed-Loop Wearable Framework for Real-Time Agitation Detection and Automated Personalized Music Intervention in Dementia Care: Development and Pilot Deployment," *IEEE Journal of Biomedical and Health Informatics*, under major revision.
+* **H. Zhou**, et al., "A Closed-Loop Wearable Framework for Real-Time Agitation Detection and Automated Personalized Music Intervention in Dementia Care: Development and Pilot Deployment," *IEEE Journal of Biomedical and Health Informatics*, under review.
 * **H. Zhou**, et al., "Contralateral sEMG for Robot-Motion Decoding With and Without Explicit Inter-Arm Interaction: A Surgical Teleoperation Study," *IEEE Transactions on Medical Robotics and Bionics*, under review.
 * Y. Song, Y. Fang, R. Wang, **H. Zhou**, et al., "A digital molecular microscope reveals dynamic secretion circuits of CAR-T serial killing," under review.
-* Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *arXiv preprint* arXiv:2611.04083, 2026. [arXiv](https://arxiv.org/abs/2611.04083)
+* Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *IEEE Robotics and Automation Letters*, under review; arXiv:2611.04083, 2026. [arXiv](https://arxiv.org/abs/2611.04083)
 
 **Conference**
 * K. Ray, **H. Zhou**, K. Kurabayashi, N. Jiang, and Q. Zhou, "Quantifying Autonomic Responses to Music Intervention in Dementia," *Alzheimer's & Dementia*, vol. 22, no. S4, Art. no. e006687, Dec. 2026.

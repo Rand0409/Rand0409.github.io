@@ -44,10 +44,10 @@ Selected Publications
 * P. Paik, X. Zhou, and **H. Zhou**, "Passive and Safety-Critical Haptics-Enabled Framework for Time-Delayed Robot Teleoperation," *IEEE Haptics Symposium (HAPTICS)*, 2026.
 
 **Under Review**
-* **H. Zhou**, et al., "A Closed-Loop Wearable Framework for Real-Time Agitation Detection and Automated Personalized Music Intervention in Dementia Care: Development and Pilot Deployment," *IEEE Journal of Biomedical and Health Informatics*, under major revision.
+* **H. Zhou**, et al., "A Closed-Loop Wearable Framework for Real-Time Agitation Detection and Automated Personalized Music Intervention in Dementia Care: Development and Pilot Deployment," *IEEE Journal of Biomedical and Health Informatics*, under review.
 * **H. Zhou**, et al., "Contralateral sEMG for Robot-Motion Decoding With and Without Explicit Inter-Arm Interaction: A Surgical Teleoperation Study," *IEEE Transactions on Medical Robotics and Bionics*, under review.
 * Y. Song, Y. Fang, R. Wang, **H. Zhou**, et al., "A digital molecular microscope reveals dynamic secretion circuits of CAR-T serial killing," under review.
-* Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *arXiv preprint*, 2026. [[arXiv]](https://arxiv.org/abs/2611.04083)
+* Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *IEEE Robotics and Automation Letters*, under review; arXiv preprint, 2026. [[arXiv]](https://arxiv.org/abs/2611.04083)
 
 Teaching
 ======
