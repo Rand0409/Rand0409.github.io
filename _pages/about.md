@@ -9,28 +9,17 @@ redirect_from:
 ---
 I am Haoran Zhou (周浩然), a Ph.D. candidate in Mechanical Engineering at the NYU Tandon School of Engineering, advised by Prof. Katsuo Kurabayashi and Prof. Chris Clark.
 
-My research focuses on robot learning and learning from human signals, including world models, reinforcement learning, sim2real transfer, and wearable sensing. I am especially interested in deformable-object manipulation and affective human–robot interaction.
+My doctoral research focuses on human–robot interaction (HRI), human–computer interaction (HCI), wearable sensing, and representation learning.
 
 Before my Ph.D., I spent two years as an embedded systems engineer at Easy Aerial Inc. in the Brooklyn Navy Yard, working on autonomous drone hardware and software.
 
 [Download my CV (PDF)](/files/Haoran_Zhou_CV.pdf)
 
-Research Projects
+Current Research Projects
 ======
 
-**World Models for Robot Manipulation**  
-Learning world models and robot policies in simulation, evaluated on the dVRK and a Franka arm.
-
-**Wearable Sensing for Surgical Teleoperation**  
-Decoding surgeons' arm and hand motion from wearable muscle and motion sensors to control a surgical robot.
-
-**Closed-Loop Wearable AI for Dementia Care**  
-*With NYU Langone Health and MJHS*  
-A wearable system that detects agitation in people with dementia and responds with personalized music, tested in a nursing home.
-
-**A digital molecular microscope reveals coordinated secretion dynamics in CAR-T serial killing (dFAST)**  
-*With NYU Langone Health and the University of Michigan*  
-Computer vision models for tracking immune and tumor cells over long time-lapse microscopy videos.
+**RUA + WAM for DLO Manipulation**  
+A Robot-Use Agent (RUA) proposes grasps and motions, and a World Action Model (WAM) predicts how each action will deform a rope, cable, or surgical suture. Visual feedback helps the agent replan when a deformable linear object (DLO) slips or changes shape.
 
 Selected Publications
 ======
@@ -53,7 +42,7 @@ Selected Publications
 
 Teaching
 ======
-* ME-UY 4112 Mechanical Engineering Senior Design, Mentor, NYU, Fall 2026Mentor: 
+* ME-UY 4112 Mechanical Engineering Senior Design, Mentor, NYU, Fall 2026
 * ME-GY 997X MS Thesis in Mechanical Engineering, Mentor, NYU, Spring 2026
 * ME-GY 997X MS Thesis in Mechanical Engineering, Mentor, NYU, Fall 2025
 * ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, Teaching Assistant, NYU, Fall 2024

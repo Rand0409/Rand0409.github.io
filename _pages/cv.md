@@ -11,6 +11,8 @@ redirect_from:
 
 [Download the full CV (PDF)](/files/Haoran_Zhou_CV.pdf)
 
+My doctoral research focuses on human–robot interaction (HRI), human–computer interaction (HCI), wearable sensing, and representation learning. Before my Ph.D., I spent two years as an embedded systems engineer working on autonomous UAV hardware and software.
+
 Education
 ======
 * Ph.D. in Mechanical Engineering, New York University, 09/2023 – Present
@@ -19,13 +21,12 @@ Education
 * Exchange Program in Engineering, Purdue University, 09/2014 – 06/2018
 * B.E. in Mechanical Engineering, Anhui University of Technology, 08/2017 – 05/2018
 
-Research Experience
+Current Research Projects
 ======
-* **Ph.D. Candidate, New York University**, 09/2023 – Present
-  * World Models for Robot Manipulation
-  * Bilateral sEMG–IMU for Robot-Motion Decoding in Surgical Teleoperation
-  * End-to-End Closed-Loop Wearable AI System for Dementia Care (with NYU Langone Health and MJHS)
-  * A digital molecular microscope reveals coordinated secretion dynamics in CAR-T serial killing, dFAST Project (with NYU Langone Health and the University of Michigan)
+**Ph.D. Candidate, New York University** · September 2023 – Present
+
+**RUA + WAM for DLO Manipulation**  
+A Robot-Use Agent (RUA) proposes grasps and motions, and a World Action Model (WAM) predicts how each action will deform a rope, cable, or surgical suture. Visual feedback helps the agent replan when a deformable linear object (DLO) slips or changes shape.
 
 Industry Experience
 ======
@@ -65,14 +66,6 @@ Publications
 Patents
 ======
 * Y. Song, K. Kurabayashi, and **H. Zhou**, "Systems and Methods for Spatiotemporal Molecular Imaging and Functional Profiling of Individual Cells," U.S. Provisional Patent Application No. 64/120,757, filed July 28, 2026.
-
-Skills
-======
-* **Robot Learning:** reinforcement learning (SAC, PPO), imitation learning (ACT), world models, real2sim/sim2real transfer, system identification, deformable-object manipulation
-* **Machine Learning & Vision:** PyTorch, multimodal and representation learning, transformers, diffusion models, DINOv2, RF-DETR, SAM 2.1, segmentation, tracking
-* **Robotics & Simulation:** dVRK, Franka, ROS/ROS 2, Genesis, MuJoCo, Isaac Lab, PhysX
-* **Sensing & Embedded:** PPG, EDA, sEMG, IMU, NVIDIA Jetson, ESP32, PX4, MAVLink, PCB design (Altium, KiCad)
-* **Fabrication:** SolidWorks / Fusion 360, CNC machining, manual milling, lathe, laser cutting, 3D printing
 
 Professional Service
 ======
