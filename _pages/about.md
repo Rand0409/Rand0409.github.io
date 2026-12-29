@@ -53,14 +53,12 @@ Selected Publications
 
 Teaching
 ======
-* ME-UY 4112 Mechanical Engineering Senior Design, NYU, Fall 2026
-  * Mentor: *Intelligent Companion Robot for ADRD Care*
-  * Mentor: *Low-Cost Precision Setup Joint for the dVRK*
-* ME-GY 997X MS Thesis in Mechanical Engineering, Master’s Thesis Mentor, NYU, Spring 2026
-* ME-GY 997X MS Thesis in Mechanical Engineering, Master’s Thesis Mentor, NYU, Fall 2025
-* ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, NYU, Fall 2024
-  * Teaching Assistant
+* ME-UY 4112 Mechanical Engineering Senior Design, Mentor, NYU, Fall 2026Mentor: 
+* ME-GY 997X MS Thesis in Mechanical Engineering, Mentor, NYU, Spring 2026
+* ME-GY 997X MS Thesis in Mechanical Engineering, Mentor, NYU, Fall 2025
+* ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, Teaching Assistant, NYU, Fall 2024
 
 Professional Service
 ======
-* Reviewer: *ACM Transactions on Human-Robot Interaction (THRI)*; *IEEE Transactions on Medical Robotics and Bionics (T-MRB)*
+* Reviewer: *ACM Transactions on Human-Robot Interaction (THRI)*; 
+            *IEEE Transactions on Medical Robotics and Bionics (T-MRB)*
