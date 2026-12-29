@@ -11,7 +11,7 @@ I am Haoran Zhou (周浩然), a Ph.D. candidate in Mechanical Engineering at the
 
 My doctoral research focuses on human–robot interaction (HRI), human–computer interaction (HCI), wearable sensing, and representation learning.
 
-Before my Ph.D., I spent two years as an embedded systems engineer at Easy Aerial Inc. in the Brooklyn Navy Yard, working on autonomous drone hardware and software.
+Before my Ph.D., I worked as an embedded systems engineer at Easy Aerial Inc. in the Brooklyn Navy Yard, working on autonomous drone hardware and software.
 
 [Download my CV (PDF)](/files/Haoran_Zhou_CV.pdf)
 
