@@ -11,7 +11,7 @@ redirect_from:
 
 [Download the full CV (PDF)](/files/Haoran_Zhou_CV.pdf)
 
-My doctoral research focuses on human–robot interaction (HRI), human–computer interaction (HCI), wearable sensing, and representation learning. Before my Ph.D., I spent two years as an embedded systems engineer working on autonomous UAV hardware and software.
+My doctoral research focuses on human–robot interaction (HRI), human–computer interaction (HCI), wearable sensing, and representation learning. Before starting my Ph.D., I worked as an embedded systems engineer at Easy Aerial, where I developed hardware and software for autonomous drones.
 
 Education
 ======
