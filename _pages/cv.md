@@ -25,7 +25,7 @@ Research Experience
   * World Models for Robot Manipulation
   * Bilateral sEMG–IMU for Robot-Motion Decoding in Surgical Teleoperation
   * End-to-End Closed-Loop Wearable AI System for Dementia Care (with NYU Langone Health and MJHS)
-  * A Digital Molecular Microscope Reveals Dynamic Secretion Circuits of CAR-T Serial Killing, dFAST Project (with NYU Langone Health and the University of Michigan)
+  * A digital molecular microscope reveals coordinated secretion dynamics in CAR-T serial killing, dFAST Project (with NYU Langone Health and the University of Michigan)
 
 Industry Experience
 ======
@@ -39,15 +39,19 @@ Teaching & Mentoring
 * ME-UY 4112 Mechanical Engineering Senior Design, Senior Design Mentor, Fall 2026
   * Intelligent Companion Robot for ADRD Care
   * Low-Cost Precision Setup Joint for the dVRK
+* ME-GY 997X MS Thesis in Mechanical Engineering, Master’s Thesis Mentor, NYU, Spring 2026
+* ME-GY 997X MS Thesis in Mechanical Engineering, Master’s Thesis Mentor, NYU, Fall 2025
 * ROB-UY 3404 Introduction to Haptics and Telerobotics in Medicine, Teaching Assistant, Fall 2024
 
 Publications
 ======
 
+**Preprint**
+* Y. Song, Y. Fang, R. Wang, **H. Zhou**, et al., “A digital molecular microscope reveals coordinated secretion dynamics in CAR-T serial killing,” *bioRxiv*, 2026. [doi:10.64898/2026.12.23.776296](https://doi.org/10.64898/2026.12.23.776296)
+
 **Under Review**
 * **H. Zhou**, et al., "A Closed-Loop Wearable Framework for Real-Time Agitation Detection and Automated Personalized Music Intervention in Dementia Care: Development and Pilot Deployment," *IEEE Journal of Biomedical and Health Informatics*, under review.
 * **H. Zhou**, et al., "Contralateral sEMG for Robot-Motion Decoding With and Without Explicit Inter-Arm Interaction: A Surgical Teleoperation Study," *IEEE Transactions on Medical Robotics and Bionics*, under review.
-* Y. Song, Y. Fang, R. Wang, **H. Zhou**, et al., "A digital molecular microscope reveals dynamic secretion circuits of CAR-T serial killing," under review.
 * Q. Cheng, R. Khorrambakht, M. Y. Kabouri, Q. N. Nguyen, L. Macesanu, **H. Zhou**, Y. Wang, and L. Righetti, "MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning," *IEEE Robotics and Automation Letters*, under review; arXiv:2611.04083, 2026. [arXiv](https://arxiv.org/abs/2611.04083)
 
 **Conference**
